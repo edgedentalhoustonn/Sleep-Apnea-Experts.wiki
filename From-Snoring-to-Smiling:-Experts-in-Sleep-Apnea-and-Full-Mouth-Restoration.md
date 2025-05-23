@@ -5,7 +5,7 @@
 <p style="text-align: justify;">&nbsp;</p>
 <p style="text-align: justify;">Symptoms may be loud snoring, a choking feeling in sleep and feeling sleepy most of the day. If you realize you have these symptoms, finding help from a sleep specialist or somnologist will be important.</p>
 <p style="text-align: justify;"></p>
-<p><img src="https://file2.hpage.com/015384/34/bilder/1747981464789.png" border="0" alt="" width="400" height="267" style="display: block; margin-left: auto; margin-right: auto;" data-meta="null" data-data="[object Object]"></p>
+<p><img src="https://www.edgedentalhouston.com/wp-content/uploads/2024/05/Laser-Gum-Depigmentation.jpg" border="0" alt="" width="400" height="266" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <h2 style="text-align: justify;">The Link Between Sleep Apnea and Dental Health</h2>
 <p style="text-align: justify;">People with unmanaged sleep apnea may encounter many dental health concerns.</p>
 <p style="text-align: justify;">&nbsp;</p>
@@ -27,8 +27,7 @@
 <p style="text-align: justify;">● &nbsp; &nbsp; Pain in the jaw or when the jaw is out of place</p>
 <p style="text-align: justify;">&nbsp;</p>
 <p style="text-align: justify;">● &nbsp; &nbsp; Gum disease</p>
-<p style="text-align: justify;"></p>
-<p style="text-align: justify;"><img src="https://file2.hpage.com/015384/34/bilder/1747981464579.png" border="0" alt="" width="400" height="267" style="display: block; margin-left: auto; margin-right: auto;" data-meta="null" data-data="[object Object]">&nbsp;</p>
+<p><img src="https://www.edgedentalhouston.com/wp-content/uploads/2020/01/Edge-Dental-Dr-Lai-Work.jpg.webp" border="0" alt="" width="400" height="267" style="display: block; margin-left: auto; margin-right: auto;">&nbsp;</p>
 <p style="text-align: justify;"><strong>Treatment options may include:</strong></p>
 <p style="text-align: justify;"></p>
 <p style="text-align: justify;">● &nbsp; &nbsp; Dental Implants: Use strong implants to replace your missing teeth.</p>
